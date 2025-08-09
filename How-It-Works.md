@@ -1,4 +1,4 @@
-# How It Works ?
+# How It Works
 
 ## From User Input to Data Storage
 
