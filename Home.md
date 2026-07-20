@@ -1,5 +1,8 @@
 ## Welcome to the letsgodb wiki!
 
+> [!WARNING]
+> This wiki page is outdated.   
+
 Here you'll find some technical specifications of the project, how it is built and the methods used to handle different aspect of the database.
 
 letsgodb is a lightweight, educational SQL database engine written in Go, designed to help you understand database internals by building your own from scratch.
